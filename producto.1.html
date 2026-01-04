@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalle - Mercado del Reino</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Mercado del Reino</h1>
+        <a href="index.html" class="btn">Volver</a>
+    </header>
+
+    <main>
+        <section class="detalle-producto">
+            <img src="manzana.jpg" alt="Manzana">
+            <div class="info">
+                <h2>Manzanas del Huerto Real</h2>
+                <p>Crujientes y cultivadas en los huertos reales.</p>
+                <p id="precio-txt">Precio: 5 monedas de oro</p>
+                <p>Disponibilidad: En stock</p>
+                <button onclick="aplicarOferta('precio-txt', 3)">Regatear Precio</button>
+                <button onclick="addToCart('Manzanas')">Añadir a la bolsa</button>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2025 Mercado del Reino</p></footer>
+</body>
+</html>

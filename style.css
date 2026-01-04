@@ -1,0 +1,140 @@
+body {
+  font-family: "Garamond", serif;
+  margin: 0;
+  padding: 0;
+  background: #fdf4e3;
+  color: #4b3e2b;
+}
+
+header {
+  background: #8b5e3c;
+  color: #fdf4e3;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 4px solid #d4af37;
+}
+
+header h1 {
+  font-family: "Uncial Antiqua", cursive;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  color: #fdf4e3;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+h2 {
+  color: #3a5f0b;
+  font-family: "Uncial Antiqua", cursive;
+  text-align: center;
+  font-size: 2.2rem;
+}
+
+.grid-categorias,
+.grid-productos {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.categoria,
+.producto {
+  background: #fff7e6;
+  padding: 20px;
+  border-radius: 12px;
+  border: 3px solid #8b5e3c;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.categoria:hover,
+.producto:hover {
+  transform: translateY(-10px);
+}
+
+.producto img,
+.categoria img,
+.detalle-producto img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  border: 2px solid #d4af37;
+}
+
+.btn, button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #d4af37;
+  color: #4b3e2b;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  border: 2px solid #8b5e3c;
+  cursor: pointer;
+}
+
+#banner {
+  background: #e9dcc9;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Uncial Antiqua", cursive;
+  font-size: 1.5rem;
+  animation: pulse 3s infinite alternate;
+}
+
+@keyframes pulse {
+  from { opacity: 0.7; }
+  to { opacity: 1; }
+}
+
+.detalle-producto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.info {
+  flex: 1;
+  min-width: 300px;
+}
+
+footer {
+  background: #8b5e3c;
+  color: #fdf4e3;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 4px solid #d4af37;
+}
+
+@media (max-width: 768px) {
+  .detalle-producto {
+    flex-direction: column;
+    align-items: center;
+  }
+}
